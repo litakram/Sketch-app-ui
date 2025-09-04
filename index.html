@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sketra - Donnez Vie à Vos Croquis avec l'IA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>SKETRA</h2>
+                <div class="logo-glow"></div>
+            </div>
+            <div class="nav-menu">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#service" class="nav-link">Service</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-bg">
+            <div class="bg-animation"></div>
+            <div class="particles"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Transformez vos</span>
+                    <span class="title-line highlight">CROQUIS</span>
+                    <span class="title-line">en Œuvres d'Art</span>
+                </h1>
+                <p class="hero-subtitle">
+                    L'intelligence artificielle révolutionnaire qui donne vie à vos dessins
+                    avec des animations époustouflantes et des effets visuels futuristes
+                </p>
+                <div class="hero-cta">
+                    <button class="cta-button" onclick="goToSketch()">
+                        <span class="cta-text">Commencer à Créer</span>
+                        <div class="cta-glow"></div>
+                        <i class="fas fa-rocket"></i>
+                    </button>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-tag">
+                        <i class="fas fa-magic"></i>
+                        <span>IA Avancée</span>
+                    </div>
+                    <div class="feature-tag">
+                        <i class="fas fa-palette"></i>
+                        <span>Outils Pro</span>
+                    </div>
+                    <div class="feature-tag">
+                        <i class="fas fa-bolt"></i>
+                        <span>Temps Réel</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="character-container">
+                    <div class="character character-1">
+                        <div class="character-glow"></div>
+                    </div>
+                    <div class="character character-2">
+                        <div class="character-glow"></div>
+                    </div>
+                    <div class="character character-3">
+                        <div class="character-glow"></div>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="floating-icon"><i class="fas fa-pencil-alt"></i></div>
+                    <div class="floating-icon"><i class="fas fa-brush"></i></div>
+                    <div class="floating-icon"><i class="fas fa-shapes"></i></div>
+                    <div class="floating-icon"><i class="fas fa-image"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Service Description -->
+    <section id="service" class="service">
+        <div class="service-container">
+            <div class="section-header">
+                <h2 class="section-title">Comment Sketra Fonctionne</h2>
+                <p class="section-subtitle">Une technologie révolutionnaire au service de votre créativité</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-draw-polygon"></i>
+                    </div>
+                    <h3>Dessinez Librement</h3>
+                    <p>Utilisez notre éditeur avancé avec des outils professionnels : pinceaux personnalisables, formes géométriques, texte stylé et arrière-plans dynamiques.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>IA Transformatrice</h3>
+                    <p>Notre intelligence artificielle analyse votre croquis et lui donne vie avec des animations fluides, des effets de lumière et des transformations époustouflantes.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3>Animations Vivantes</h3>
+                    <p>Regardez vos créations prendre vie avec des mouvements naturels, des transitions fluides et des effets visuels de qualité cinématographique.</p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+            <div class="service-demo">
+                <div class="demo-preview">
+                    <div class="demo-screen">
+                        <div class="demo-content">
+                            <div class="demo-sketch"></div>
+                            <div class="demo-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="demo-result">
+                                <div class="animated-character"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Prêt à Révolutionner Votre Art ?</h2>
+                    <p>Rejoignez des milliers de créateurs qui utilisent déjà Sketra pour transformer leurs idées en œuvres d'art animées extraordinaires.</p>
+                    <div class="contact-features">
+                        <div class="contact-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Gratuit pour commencer</span>
+                        </div>
+                        <div class="contact-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Aucune installation requise</span>
+                        </div>
+                        <div class="contact-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Résultats instantanés</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Restons en Contact</h3>
+                    <form class="form">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Votre nom" required>
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Votre email" required>
+                            <div class="input-glow"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input form-textarea" placeholder="Votre message" rows="4" required></textarea>
+                            <div class="input-glow"></div>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <span>Envoyer le Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>SKETRA</h3>
+                    <p>L'avenir de la création artistique</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#accueil">Accueil</a>
+                    <a href="#service">Service</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">Conditions</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sketra. Tous droits réservés. Créé avec ❤️ pour les créateurs.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
